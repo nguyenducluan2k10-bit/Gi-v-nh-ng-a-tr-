@@ -1,4 +1,4 @@
-\# karaoke.py
+
 # Yêu cầu: pygame (pip install pygame)
 # Cấu hình: chỉnh các biến dưới đây cho phù hợp với file của bạn.
 
